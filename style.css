@@ -1,0 +1,44 @@
+
+    body {
+        background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+        font-family: Arial, sans-serif;
+        text-align: center;
+        color: #333;
+    }
+
+    h1 {
+        margin-top: 40px;
+        animation: aparecer 2s ease;
+    }
+
+    @keyframes aparecer {
+        from {opacity: 0;}
+        to {opacity: 1;}
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    .boton {
+        background-color: #3498db;
+        color: white;
+        padding: 15px 30px;
+        margin: 20px;
+        border: none;
+        border-radius: 10px;
+        font-size: 18px;
+        cursor: pointer;
+        transition: transform 0.3s, background-color 0.3s;
+    }
+
+    .boton:hover {
+        transform: scale(1.1);
+        background-color: #1abc9c;
+    }
+
+    #nombreUsuario {
+        font-size: 22px;
+        color: #2c3e50;
+        margin-top: 20px;
+    }

@@ -1,0 +1,42 @@
+body {
+        background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+        font-family: Arial, sans-serif;
+        text-align: center;
+    }
+
+    table {
+        margin: 40px auto;
+        border-collapse: collapse;
+        width: 70%;
+    }
+
+    th, td {
+        border: 2px solid #2980b9;
+        padding: 15px;
+        font-size: 18px;
+    }
+
+    th {
+        background-color: #3498db;
+        color: white;
+        animation: cambiarColor 2s infinite alternate;
+    }
+
+    @keyframes cambiarColor {
+        from {background-color: #3498db;}
+        to {background-color: #1abc9c;}
+    }
+
+    .boton {
+        background-color: #e67e22;
+        color: white;
+        padding: 10px 25px;
+        margin: 10px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+
+    .boton:hover {
+        background-color: #d35400;
+    }
